@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Dhvani Offline</string>
+    <string name="title_activity_main">Dhvani Offline</string>
+    <string name="package_name">org.itu.dhvanioffline</string>
+    <string name="custom_url_scheme">org.itu.dhvanioffline</string>
+</resources>
